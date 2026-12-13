@@ -1,0 +1,7 @@
+body { background-color: #f6f8fb; }
+.navbar-brand { font-weight: 700; letter-spacing: 0.3px; }
+.card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.card:hover { transform: translateY(-2px); }
+.modal-backdrop-custom { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.5); z-index: 1050; }
+.modal-custom { position: fixed; inset: 0; z-index: 1055; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.campo-requerido::after { content: " *"; color: #dc3545; }
