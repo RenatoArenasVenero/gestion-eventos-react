@@ -16,43 +16,12 @@ gestion-eventos/
 ## Tecnologías
 React 18 · React Router · Axios · Bootstrap 5 · Vite · Jest · React Testing Library · Cypress (opcional) · Git y GitHub
 
-## Cómo ejecutarlo (Windows / PowerShell, un comando por línea)
-
-Requisito: Node.js 18 o superior (`node -v`).
-
-**1. Backend** (terminal 1)
-```
-cd backend
-npm install
-npm start
-```
-Debe mostrar: `API de eventos en http://localhost:4000/api`
-
-**2. Frontend** (terminal 2)
-```
-cd frontend
-npm install
-npm run dev
-```
-Abrir http://localhost:5173
-
 ## Pruebas
 ```
 cd frontend
 npm test
 npm run test:coverage
 ```
-Las pruebas unitarias y de integración no necesitan el backend (la API se simula con mocks).
-
-Pruebas funcionales con Cypress (opcional):
-```
-cd frontend
-npm install --save-dev cypress
-npm run dev
-npm run cypress:open
-```
-(En otra terminal, con el frontend corriendo. Elegir "E2E Testing" y el navegador.)
-
 ## API REST
 | Método | Ruta | Descripción |
 |---|---|---|
